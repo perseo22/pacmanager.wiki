@@ -1,3 +1,5 @@
+[![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=david.tv@gmail.com&lc=US&item_name=PAC%20Manager&currency_code=USD&bn=PP-DonationsBF:btn_donateCC_LG.gif:NonHosted" title="Donate using paypal")
+
 * PAC (Perl Auto Connector), by David Torrejon Vaquerizas (david.tv@gmail.com), is FREE software, released under GNU's GPLv3 license.
 * PAC is a SecureCRT/Putty/etc (connections manager with automations) equivalent for the Linux world.
 * FEATURES (by now):
