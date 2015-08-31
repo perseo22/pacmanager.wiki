@@ -1,4 +1,4 @@
-== Selected features ==
+** Selected features **
 
 * GUI to manage/launch connections to remote machines.
 * Script Scripting capabilities, similar to SecureCRT
