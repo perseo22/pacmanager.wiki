@@ -1,5 +1,3 @@
-**Selected features**
-
 * PAC (Perl Auto Connector), by David Torrejon Vaquerizas (david.tv@gmail.com), is FREE software, released under GNU's GPLv3 license.
 * PAC is a SecureCRT/Putty/etc (connections manager with automations) equivalent for the Linux world.
 * FEATURES (by now):
