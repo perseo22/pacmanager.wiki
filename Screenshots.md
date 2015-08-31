@@ -1,5 +1,3 @@
-== Screenshots ==
-
 ![Main TABs page](https://upload.wikimedia.org/wikipedia/commons/d/d2/Pacmanager1.png)
 ![Connection Edit](https://upload.wikimedia.org/wikipedia/commons/d/d2/Pacmanager2.png)
 ![Splitted connections and Cluster view](https://upload.wikimedia.org/wikipedia/commons/d/d2/Pacmanager3.png)
